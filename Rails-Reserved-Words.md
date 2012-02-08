@@ -1,6 +1,6 @@
-###Here's the original list from the Cheat Sheets site:
+###Here's the original list of Rails Reserved Words from the Cheat Sheets site:
 
-Please add or edit as you see fit. I will sort the list once a day.
+This list is probably from the 2.x era, and there's a distinct lack of canonical references for this simple question. Please add or edit as you see fit. I will sort the list once a day.
 
 * ADDITIONAL_LOAD_PATHS
 * ARGF
@@ -170,3 +170,7 @@ Please add or edit as you see fit. I will sort the list once a day.
 * YAML
 * ZeroDivisionError
 * type
+
+###Common Gems Reserved Words
+
+Please add another list for words reserved by a particular Gem.
