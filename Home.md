@@ -1,5 +1,7 @@
 ###Here's the original list from the Cheat Sheets site:
 
+Please add or edit as you see fit. I will sort the list once a day.
+
 * ADDITIONAL_LOAD_PATHS
 * ARGF
 * ARGV
@@ -168,5 +170,3 @@
 * YAML
 * ZeroDivisionError
 * type
-
-Please add or edit as you see fit. I will sort the list once a day.
