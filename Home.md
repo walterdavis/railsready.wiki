@@ -1,5 +1,7 @@
 ###Rails Reserved Words
 
+Please visit the [Heroku app](http://reservedwords.herokuapp.com) where all of this is searchable and so forth.
+
 This list is from the Cheat Sheets site, and probably from the 2.x era, and there's a distinct lack of newer canonical references for this simple question. Please add or edit as you see fit. I will sort the list once a day.
 
 * ADDITIONAL_LOAD_PATHS
