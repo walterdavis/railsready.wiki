@@ -1,4 +1,4 @@
-###Rails Reserved Words
+### Rails Reserved Words
 
 Please visit the [Heroku app](http://reservedwords.herokuapp.com) where all of this is searchable and so forth.
 
